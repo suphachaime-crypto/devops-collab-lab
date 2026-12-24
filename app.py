@@ -6,7 +6,7 @@ def get_welcome_message() :
     return "Welcome to our team project!"
 
 def auth_user():
-    return "Hello world!"  
+    return "Hello,world!"  
     
 if __name__ == "__main__":
     print(f"{APP_NAME} V{VERSION}: {get_welcome_message()}")
